@@ -1,0 +1,6 @@
+curve,auc,positives,negatives
+Detection,0.848223,1600,800
+Santa,0.957390,400,1200
+UFO,0.925540,400,1200
+Bird,0.956344,400,1200
+Rocket,0.961508,400,1200
